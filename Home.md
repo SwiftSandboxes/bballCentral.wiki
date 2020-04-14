@@ -1,4 +1,4 @@
-Welcome to the bballCentral wiki!
+**_Welcome to the bballCentral wiki!_**
 
 # About BBallSim
 
@@ -27,6 +27,9 @@ _Note:_ If the dependency is another SwiftSandboxes repository, look to its READ
       * On mac: `brew install mysql`
     * **k8s Installation**:
       * `helm install bballsql --set mysqlRootPassword=<<askAbballCentralOwner>>,mysqlUser=<<yourUsername>>,mysqlPassword=<<passForYourUser>> stable/mysql`
+      * Note that if we decide to move to one mysql instance per app, a new mysql instance could be deployed with the needed schema in place by adding it to the helm install command
+        * Example: `helm install simsql --set mysqlRootPassword=<<askAbballCentralOwner>>,mysqlUser=<<yourUsername>>,mysqlPassword=<<passForYourUser>>,mysqlDatabase=commish stable/mysql`
+        * See https://github.com/helm/charts/tree/master/stable/mysql
   * _Note:_ After helm install, the following instructions are given for how to connect to the DB directly from the host machine. It is expected that this will be the method developers will use for interacting directly with the DB (as opposed to through a service or etc.) during development.
     ``` 
     To connect to your database directly from outside the K8s cluster:
