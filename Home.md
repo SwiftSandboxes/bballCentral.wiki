@@ -19,6 +19,8 @@ _Note:_ If the dependency is another SwiftSandboxes repository, look to its READ
 
 * **Helm** (we use Helm to deploy to k8s)
   * https://helm.sh/docs/intro/install/
+  * Check your helm repo using the following command: helm repo list
+  * If the repo list is empty, run the following command: helm repo add stable https://kubernetes-charts.storage.googleapis.com/
 
 * **MySql** 
   ###### _Note:_ One MySql DB instance might be used by multiple services. Each service would have its own schema. In a later, more robust scenario, we'd likely move to having multiple MySql databases instead of having services share a database with separate schemas to alleviate load and make independent deployment easier. Nevertheless, this info is currently here because we might share a single database instance for this initial, simplified version of the app.
