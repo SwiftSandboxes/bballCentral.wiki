@@ -15,3 +15,6 @@ DATABASE WITH ENTITY FRAMEWORK
 * http://thesushil.com/2019/07/asp-net-core-entity-framework-core-and-mysql-integration/
 * https://www.c-sharpcorner.com/article/how-to-connect-mysql-with-asp-net-core/
 
+API/INTEGRATION TESTING
+* Followed this mostly for API tests but used real DB during testing locally https://fullstackmark.com/post/20/painless-integration-testing-with-aspnet-core-web-api
+
