@@ -1,4 +1,5 @@
 following https://abh.ai/blog/how-set-jenkins-and-dev-servers-home-using-raspberry-pi with my linux box sitting on a old macbook
+also following https://dev.to/zduey/how-to-set-up-an-ssh-server-on-a-home-computer to just verify I can call from one PC to another via SSH
 
 ## Install openssh-sever
 hit a problem with it not being able to find stuff
